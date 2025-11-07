@@ -172,6 +172,51 @@ How it helps:
 
 [Documentation](./docs/testnet_api.md)
 
+### 🔌 VS Code Language Extensions
+**Enhanced IDE Support for Algorand Smart Contract Development**
+
+The Algorand language extensions enhance IDE support by working alongside the standard Python and TypeScript language servers to provide additional Algorand-specific features, including smart contract validation and verification with relevant errors and warnings, as well as suggested fixes for common issues when developing Algorand smart contracts.
+
+#### Algorand Python Extension
+
+The Algorand Python language extension brings language server powered capabilities to your smart contract authoring experience in Visual Studio Code. It extends the results from your installed Python language server to provide Algorand Python specific diagnostics and code actions.
+
+Key features:
+- Works alongside your installed Python language server
+- Automatically discovers the PuyaPy version installed in your project venv
+- Algorand Python smart contract-aware code analysis, diagnostics and validation
+- Quick fixes for common Algorand Python issues, helping you learn the Algorand Python language as you build
+
+Requirements:
+- [Visual Studio Code](https://code.visualstudio.com/download) 1.80.0 or higher
+- [Python extension for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
+- [Python](https://www.python.org/downloads/) 3.12 or higher
+- [PuyaPy](https://pypi.org/project/puyapy/) 5.3.0 or higher
+
+[Marketplace Link](https://marketplace.visualstudio.com/items?itemName=AlgorandFoundation.algorand-python-vscode)
+
+>[!NOTE] 
+> The Algorand Python VS Code extension is currently in **beta**.
+
+#### Algorand TypeScript Extension
+
+The Algorand TypeScript VS Code extension enhances TypeScript development for Algorand applications, providing specialized support for TEALScript and Algorand TypeScript utilities.
+
+Key features:
+- Works alongside your installed TypeScript language server
+- Algorand TypeScript smart contract-aware code analysis, diagnostics and validation
+- Quick fixes for common TypeScript Python issues, helping you learn the Algorand TypeScript language as you build
+
+
+Requirements: 
+- [Visual Studio Code](https://code.visualstudio.com/download) 1.80.0 or higher
+- [puya-ts](https://www.npmjs.com/package/@algorandfoundation/puya-ts) 1.0.1 or higher
+
+[Marketplace Link](https://marketplace.visualstudio.com/items?itemName=AlgorandFoundation.algorand-typescript-vscode)
+
+>[!NOTE] 
+>The Algorand TypeScript VS Code extension is currently in **beta**
+
 ## Getting Started
 
 ### Quick Install (Recommended)
